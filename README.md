@@ -2,7 +2,7 @@
 
 Reproducibility materials for the manuscript **Uncertainty in Exoplanet Target Selection for Transmission Spectroscopy: Shortlist Stability and Measurement Precision**.
 
-This is a catalogue-based sensitivity study of the Transmission Spectroscopy Metric (TSM), not a detection of new planets or an instrument-specific forecast. The manuscript is a research draft; this repository does not imply journal acceptance or peer review.
+This is a catalogue-based sensitivity study of the Transmission Spectroscopy Metric (TSM), not a detection of new planets or an instrument-specific forecast. The manuscript is a research draft.
 
 ## What is included
 
@@ -36,7 +36,7 @@ Then run:
     python run_analysis.py
     python verify_results.py
 
-The full run uses 10,000 realisations for each relevant scenario, so it may take a few minutes and can use substantial memory. All newly generated outputs are written to reproduced/; the frozen data and archived reference tables are not modified. Verification fails if a table is missing or numerical differences exceed the specified tolerances. Minor rendering differences can occur across systems because of fonts and graphics backends.
+The full run uses 10,000 realizations for each relevant scenario, so it may take a few minutes and can use substantial memory. All newly generated outputs are written to reproduced/; the frozen data and archived reference tables are not modified. Verification fails if a table is missing or numerical differences exceed the specified tolerances. Minor rendering differences can occur across systems because of fonts and graphics backends.
 
 The script is also suitable for running in an IDE. For interactive work, install Jupyter in the environment (python -m pip install jupyter) and open the included notebook from the repository root. Alternatively, extract the full repository in Colab and set the notebook's working directory to the extracted repository root so data/NASA_raw_data.csv exists. The offline notebook follows the same core calculation stages. The command-line script is the tested reproduction route.
 
@@ -106,9 +106,5 @@ The numerical input consists of public astronomical catalogue records. The snaps
 - Kempton et al. (2018), A Framework for Prioritizing the TESS Planetary Candidates Most Amenable to Atmospheric Characterization. https://doi.org/10.1088/1538-3873/aadf6f
 - NASA Exoplanet Archive, composite table explanations: https://exoplanetarchive.ipac.caltech.edu/docs/pscp_about.html
 - NASA Exoplanet Archive, calculated parameters: https://exoplanetarchive.ipac.caltech.edu/docs/pscp_calc.html
-
-## Assistance and reuse
-
-Generative AI (ChatGPT) assisted with the analysis code, output checks, literature and reference work, documentation, and manuscript drafting and revision. Users should cite the underlying data archive and the original TSM paper when using these materials.
 
 No code license has been selected on the author's behalf, and no license is asserted over third-party catalogue data. Review upstream terms and choose an appropriate code license before releasing the repository for reuse. This package omits the private manuscript and personal contact information.
