@@ -1,0 +1,9 @@
+Selection criterion,Before,Excluded,Remaining
+Unique planets,4833,0,4833
+Mass provenance labeled Mass,4833,3077,1756
+Complete physical parameters,1756,9,1747
+Positive physical parameters,1747,0,1747
+No reported parameter limits,1747,199,1548
+Planet radius below 10 Earth radii,1548,724,824
+Complete reported uncertainties,824,257,567
+Valid nonzero uncertainty bounds,567,0,567
