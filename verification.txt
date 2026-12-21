@@ -1,0 +1,20 @@
+Reproduction environment: Python 3.12.16
+NumPy 2.3.5; pandas 2.2.3; SciPy 1.17.0; Matplotlib 3.10.8
+Commands: python run_analysis.py; python verify_results.py
+Comparison: pandas assert_frame_equal, rtol=1e-9, atol=1e-10.
+
+PASS analysis_sample.csv
+PASS class_stability.csv
+PASS data_quality.csv
+PASS fraction_matched_stability.csv
+PASS measurement_precision_results.csv
+PASS monte_carlo_results.csv
+PASS robustness_results.csv
+PASS sample_selection.csv
+PASS selection_catalog.csv
+PASS selection_comparison.csv
+PASS tsm_nominal_results.csv
+PASS uncertainty_budget.csv
+PASS uncertainty_by_size_class.csv
+PASS uncertainty_diagnostics.csv
+14 reference tables matched.
